@@ -36,7 +36,7 @@ Alternatively, to manually configure VS Code, choose the appropriate JSON block 
 <tr><th align=left colspan=2>VS Code (version 1.101 or greater)</th></tr>
 <tr valign=top>
 <td>
-  
+
 ```json
 {
   "servers": {
@@ -85,7 +85,7 @@ Alternatively, to manually configure VS Code, choose the appropriate JSON block 
 
 > **Note:** Each MCP host application needs to configure a GitHub App or OAuth App to support remote access via OAuth. Any host application that supports remote MCP servers should support the remote GitHub server with PAT authentication. Configuration details and support levels vary by host. Make sure to refer to the host application's documentation for more info.
 
-> ⚠️ **Public Preview Status:** The **remote** GitHub MCP Server is currently in Public Preview. During preview, access may be gated depending on authentication type and surface:
+> **Public Preview Status:** The **remote** GitHub MCP Server is currently in Public Preview. During preview, access may be gated depending on authentication type and surface:
 > - OAuth: Subject to GitHub Copilot Editor Preview Policy until GA
 > - PAT: Controlled via your organization's PAT policies
 > - MCP Servers in Copilot policy: Enables/disables access to all MCP servers in VS Code, with other Copilot editors migrating to this policy in the coming months.
@@ -122,8 +122,8 @@ To keep your GitHub PAT secure and reusable across different MCP hosts:
 
 2. **Protect your `.env` file**
    ```bash
-   # Add to .gitignore to prevent accidental commits
-   echo ".env" >> .gitignore
+   # Add to.gitignore to prevent accidental commits
+   echo ".env" >>.gitignore
    ```
 
 3. **Reference the token in configurations**
@@ -240,7 +240,7 @@ For other MCP host applications, please refer to our installation guides:
 
 - **[GitHub Copilot in other IDEs](/docs/installation-guides/install-other-copilot-ides.md)** - Installation for JetBrains, Visual Studio, Eclipse, and Xcode with GitHub Copilot
 - **[Claude Code & Claude Desktop](docs/installation-guides/install-claude.md)** - Installation guide for Claude Code and Claude Desktop
-- **[Cursor](docs/installation-guides/install-cursor.md)** - Installation guide for Cursor IDE  
+- **[Cursor](docs/installation-guides/install-cursor.md)** - Installation guide for Cursor IDE
 - **[Windsurf](docs/installation-guides/install-windsurf.md)** - Installation guide for Windsurf IDE
 
 For a complete overview of all installation options, see our **[Installation Guides Index](docs/installation-guides/installation-guides.md)**.
@@ -886,12 +886,12 @@ The following sets of tools are available (all are on by default):
 
 <summary>Copilot coding agent</summary>
 
--   **create_pull_request_with_copilot** - Perform task with GitHub Copilot coding agent
-    -   `owner`: Repository owner. You can guess the owner, but confirm it with the user before proceeding. (string, required)
-    -   `repo`: Repository name. You can guess the repository name, but confirm it with the user before proceeding. (string, required)
-    -   `problem_statement`: Detailed description of the task to be performed (e.g., 'Implement a feature that does X', 'Fix bug Y', etc.) (string, required)
-    -   `title`: Title for the pull request that will be created (string, required)
-    -   `base_ref`: Git reference (e.g., branch) that the agent will start its work from. If not specified, defaults to the repository's default branch (string, optional)
+- **create_pull_request_with_copilot** - Perform task with GitHub Copilot coding agent
+    - `owner`: Repository owner. You can guess the owner, but confirm it with the user before proceeding. (string, required)
+    - `repo`: Repository name. You can guess the repository name, but confirm it with the user before proceeding. (string, required)
+    - `problem_statement`: Detailed description of the task to be performed (e.g., 'Implement a feature that does X', 'Fix bug Y', etc.) (string, required)
+    - `title`: Title for the pull request that will be created (string, required)
+    - `base_ref`: Git reference (e.g., branch) that the agent will start its work from. If not specified, defaults to the repository's default branch (string, optional)
 
 </details>
 
@@ -907,7 +907,7 @@ To specify toolsets you want available to the LLM, you can pass an allow-list in
 
 2. **Using Environment Variable**:
    ```bash
-   GITHUB_TOOLSETS="repos,issues,pull_requests,actions,code_security" ./github-mcp-server
+   GITHUB_TOOLSETS="repos,issues,pull_requests,actions,code_security"./github-mcp-server
    ```
 
 The environment variable `GITHUB_TOOLSETS` takes precedence over the command line argument if both are provided.
@@ -934,7 +934,7 @@ The special toolset `all` can be provided to enable all available toolsets regar
 Or using the environment variable:
 
 ```bash
-GITHUB_TOOLSETS="all" ./github-mcp-server
+GITHUB_TOOLSETS="all"./github-mcp-server
 ```
 
 ## Dynamic Tool Discovery
